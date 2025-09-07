@@ -1,0 +1,91 @@
+body {
+  font-family: Arial, sans-serif;
+  background: linear-gradient(to right, skyblue, lightcyan); /* default clear sky */
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 100vh;
+  margin: 0;
+  transition: background 1s ease;
+}
+
+.container {
+  background: white;
+  padding: 20px;
+  border-radius: 12px;
+  box-shadow: 0 4px 15px rgba(0,0,0,0.3);
+  text-align: center;
+  width: 320px;
+}
+
+h1 {
+  margin-bottom: 15px;
+  color: black;
+}
+
+.search-box {
+  margin-bottom: 20px;
+}
+
+.search-box input {
+  padding: 10px;
+  width: 65%;
+  border: 1px solid lightgray;
+  border-radius: 8px;
+  outline: none;
+}
+
+.search-box button {
+  padding: 10px;
+  border: none;
+  background: dodgerblue;
+  color: white;
+  border-radius: 8px;
+  cursor: pointer;
+  margin-top: 8px;
+}
+
+.search-box button:hover {
+  background: deepskyblue;
+}
+
+.weather-info {
+  font-size: 18px;
+  margin-top: 15px;
+  opacity: 0;
+  transform: translateY(20px);
+  transition: all 0.5s ease-in-out;
+}
+
+.weather-info.show {
+  opacity: 1;
+  transform: translateY(0);
+}
+
+.weather-info img {
+  width: 100px;
+  height: 100px;
+  animation: bounce 1.5s infinite;
+}
+
+@keyframes bounce {
+  0%, 100% { transform: translateY(0); }
+  50% { transform: translateY(-10px); }
+}
+
+/* 🌤️ Weather themes */
+.clear-sky {
+  background: linear-gradient(to right, skyblue, lightcyan);
+}
+
+.sunset {
+  background: linear-gradient(to right, orange, lightpink);
+}
+
+.stormy {
+  background: linear-gradient(to right, darkslategray, gray);
+}
+
+.night {
+  background: linear-gradient(to right, midnightblue, darkslateblue);
+}
